@@ -1,0 +1,7 @@
+age,income,loan_amount,credit_history,debt,employment_years,prediction,model25,30000,5000,Good,2000,2,0,Logistic Regression
+26,31000,6000,Good,2500,1,0,Logistic Regression
+26,31000,6000,Good,2500,1,0,Decision Tree
+25,30000,5000,Good,2000,2,0,Decision Tree
+25,30000,5000,Good,2000,2,0,Logistic Regression
+25,30000,5000,Good,2000,2,0,Decision Tree
+25,30000,5000,Good,2000,2,0,Logistic Regression
