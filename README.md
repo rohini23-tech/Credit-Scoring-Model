@@ -48,7 +48,7 @@ Credit-Scoring-Model/
 ![Prediction](screenshots/prediction.png)
 
 ### predictions history
-![ predictions history](screenshots/predictions history.png)
+![ predictions history](screenshots/predictionshistory.png)
 
 ### about
 ![about](screenshots/about.png)
