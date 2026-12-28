@@ -38,10 +38,10 @@ Credit-Scoring-Model/
 ```
 ## 📸 Screenshots
 
-### Dashboard
+### Main Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
-### overview
+### Analytics Overview
 ![overview](screenshots/overview.png)
 
 ### Prediction 
@@ -50,9 +50,8 @@ Credit-Scoring-Model/
 ### predictions history
 ![ predictions history](screenshots/predictionshistory.png)
 
-### about
+### About Project
 ![about](screenshots/about.png)
-
 
 ## ▶️ How to Run
 
