@@ -39,16 +39,16 @@ Credit-Scoring-Model/
 ## 📸 Screenshots
 
 ### Main Dashboard
-![Dashboard](screenshots/dashboard.png)
+![dashboard](screenshots/dashboard.png)
 
 ### Analytics Overview
 ![overview](screenshots/overview.png)
 
 ### Prediction 
-![Prediction](screenshots/prediction.png)
+![prediction](screenshots/prediction.png)
 
 ### predictions history
-![ predictions history](screenshots/predictionshistory.png)
+![ predictionshistory](screenshots/predictionshistory.png)
 
 ### About Project
 ![about](screenshots/about.png)
