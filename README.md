@@ -36,6 +36,23 @@ Credit-Scoring-Model/
 ├── model_comparison.csv
 └── prediction_history.csv
 ```
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### overview
+![overview](screenshots/overview.png)
+
+### Prediction 
+![Prediction](screenshots/prediction.png)
+
+### predictions history
+![ predictions history](screenshots/predictions history.png)
+
+### about
+![about](screenshots/about.png)
+
 
 ## ▶️ How to Run
 
